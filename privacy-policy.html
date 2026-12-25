@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kebijakan Privasi — EiCA (Easy iCare Email Assistant)</title>
+    <style>
+      :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --text: #141c24;
+        --muted: #52606d;
+        --primary: #1f4e8c;
+        --border: #dce3ec;
+        --badge-bg: #e8eff8;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1219;
+          --card: #131d27;
+          --text: #e6edf3;
+          --muted: #9fb0c0;
+          --primary: #7ab0ff;
+          --border: #253445;
+          --badge-bg: #18293d;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 16px 56px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 32px 28px;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--badge-bg);
+        color: var(--primary);
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+        line-height: 1.25;
+      }
+      .meta {
+        margin: 0;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+      h2 {
+        margin: 26px 0 10px;
+        font-size: 17px;
+        color: var(--primary);
+      }
+      p,
+      li {
+        font-size: 14.5px;
+      }
+      ul {
+        margin: 8px 0 14px;
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      a {
+        color: var(--primary);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 36px 0;
+      }
+      .lang-nav {
+        margin-top: 12px;
+        font-size: 13px;
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 22px 18px;
+        }
+        h1 {
+          font-size: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">EiCA • id.yazkho.eica</div>
+        <h1>Kebijakan Privasi (Privacy Policy)</h1>
+        <p class="meta">
+          Berlaku sejak: 25 Desember 2026 &middot; Pengembang: YAzKho &middot; Kontak:
+          <a href="mailto:yazkho.dev@gmail.com">yazkho.dev@gmail.com</a>
+        </p>
+        <p class="lang-nav">
+          Bahasa: <a href="#id">Indonesia</a> &middot; <a href="#en">English</a>
+        </p>
+      </header>
+
+      <section id="id">
+        <p>
+          <strong>EiCA (Easy iCare Email Assistant)</strong> adalah aplikasi utilitas independen
+          untuk membantu pengguna menyusun draf email permintaan layanan (perbaikan dan bahan
+          pakai) untuk mesin cetak/multifungsi. Aplikasi ini bukan aplikasi resmi dan tidak
+          terafiliasi dengan PT Astra Graphia Tbk.
+        </p>
+
+        <h2>1. Informasi yang Anda Masukkan</h2>
+        <p>Aplikasi hanya menyimpan data yang Anda masukkan secara langsung untuk keperluan penyusunan draf email dan pengelolaan unit:</p>
+        <ul>
+          <li><strong>Profil PIC:</strong> nama lengkap dan nomor ponsel.</li>
+          <li><strong>Kontak Email:</strong> alamat email call center tujuan dan kontak CC (teknisi lokal, atasan, atau rekan).</li>
+          <li><strong>Data Equipment:</strong> nomor equipment (6 digit), model mesin, jenis model, nama unit, nomor seri (opsional), dan alamat IP lokal mesin (opsional).</li>
+          <li><strong>Riwayat &amp; Pembacaan Perangkat:</strong> riwayat draf permintaan yang pernah dibuat serta cache pembacaan status/meter SNMP dari perangkat di jaringan lokal.</li>
+        </ul>
+
+        <h2>2. Cara Penyimpanan dan Penggunaan Data</h2>
+        <ul>
+          <li><strong>Penyimpanan Lokal Saja:</strong> Seluruh data disimpan secara lokal di perangkat Anda menggunakan penyimpanan preferensi aplikasi dan basis data SQLite lokal.</li>
+          <li><strong>Tidak Ada Server Pengembang:</strong> EiCA tidak mengoperasikan server backend, tidak mengumpulkan data pengguna ke cloud pengembang, dan tidak menggunakan SDK iklan atau analitik pihak ketiga.</li>
+          <li><strong>Akses Jaringan Lokal (SNMP):</strong> Jika Anda mengisi alamat IP perangkat dan terhubung ke jaringan yang sama, aplikasi berkomunikasi langsung dengan printer/mesin melalui protokol SNMP di jaringan lokal untuk membaca status bahan pakai, peringatan mesin, dan meter halaman.</li>
+        </ul>
+
+        <h2>3. Integrasi Aplikasi Eksternal</h2>
+        <ul>
+          <li><strong>Aplikasi Email:</strong> Saat Anda menekan tombol kirim, EiCA meneruskan isi draf, subjek, dan alamat penerima ke aplikasi email yang terpasang di perangkat Anda (misalnya Microsoft Outlook atau aplikasi email bawaan). Pengiriman email sepenuhnya berada di bawah kendali Anda di dalam aplikasi email tersebut.</li>
+          <li><strong>Tautan Eksternal:</strong> Aplikasi menyediakan tautan opsional ke Google Play Store (untuk mengunduh Microsoft Outlook) dan Trakteer (<code>https://trakteer.id/yazkho</code>) untuk dukungan sukarela. Membuka tautan tersebut tunduk pada kebijakan privasi masing-masing layanan.</li>
+        </ul>
+
+        <h2>4. Cadangan (Backup) dan Penghapusan Data</h2>
+        <ul>
+          <li>Anda dapat mengekspor atau memulihkan data (kontak CC, daftar equipment, pemetaan OID SNMP, dan riwayat permintaan) dalam format berkas JSON yang Anda simpan sendiri.</li>
+          <li>Anda dapat menghapus seluruh data aplikasi kapan saja dengan menghapus data aplikasi melalui pengaturan perangkat atau mencopot pemasangan (uninstall) EiCA.</li>
+        </ul>
+
+        <h2>5. Privasi Anak</h2>
+        <p>
+          EiCA ditujukan untuk penggunaan kerja/perkantoran dan tidak ditujukan bagi anak di bawah usia 13 tahun.
+        </p>
+
+        <h2>6. Perubahan Kebijakan &amp; Kontak</h2>
+        <p>
+          Pembaruan kebijakan privasi akan dipublikasikan pada halaman ini dengan tanggal berlaku terbaru. Jika ada pertanyaan mengenai privasi data, hubungi pengembang melalui email:
+          <a href="mailto:yazkho.dev@gmail.com">yazkho.dev@gmail.com</a>.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="en">
+        <h1>Privacy Policy (English)</h1>
+        <p>
+          <strong>EiCA (Easy iCare Email Assistant)</strong> is an independent utility application
+          that helps users prepare service and consumables request email drafts for multifunction
+          printers. EiCA is not an official app and is not affiliated with PT Astra Graphia Tbk.
+        </p>
+
+        <h2>1. Information You Provide</h2>
+        <ul>
+          <li><strong>Contact Profile:</strong> full name and mobile phone number used to populate email request templates.</li>
+          <li><strong>Email Recipients:</strong> call center email address and optional CC addresses (local technician, supervisor, or colleague).</li>
+          <li><strong>Equipment Details:</strong> 6-digit equipment number, model name, model type, unit label, optional serial number, and optional local IP address.</li>
+          <li><strong>Local Logs &amp; Readings:</strong> locally recorded request history and cached SNMP supply/meter readings.</li>
+        </ul>
+
+        <h2>2. Data Storage and Network Usage</h2>
+        <ul>
+          <li><strong>Local-Only Storage:</strong> All user data is stored exclusively on your device using local app preferences and a local SQLite database.</li>
+          <li><strong>No Developer Collection or Sharing:</strong> EiCA does not upload user data to any developer server, does not sell or share personal data with third parties, and contains no advertising or third-party analytics SDKs.</li>
+          <li><strong>Local Network SNMP:</strong> When you configure a printer IP address on the same local network, EiCA queries the device directly over SNMP to read supply levels, alerts, and page counters.</li>
+        </ul>
+
+        <h2>3. External Apps &amp; Links</h2>
+        <ul>
+          <li><strong>Email Client Integration:</strong> EiCA hands off the generated draft to the email application installed on your device (such as Microsoft Outlook or your default mail client). You review and send the email directly from that app.</li>
+          <li><strong>Optional External Links:</strong> EiCA includes optional links to Google Play Store (for installing Microsoft Outlook) and Trakteer (<code>https://trakteer.id/yazkho</code>) for voluntary support. Those external sites are governed by their own privacy policies.</li>
+        </ul>
+
+        <h2>4. Backup &amp; Data Deletion</h2>
+        <ul>
+          <li>You may manually export or restore your configuration and request history as a JSON file saved to a location you choose.</li>
+          <li>You can delete all stored data at any time by clearing app storage in your device settings or uninstalling the app.</li>
+        </ul>
+
+        <h2>5. Contact</h2>
+        <p>
+          If you have any questions about this Privacy Policy, please contact the developer at
+          <a href="mailto:yazkho.dev@gmail.com">yazkho.dev@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
